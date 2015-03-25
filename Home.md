@@ -9,3 +9,5 @@ Services known to offer this authentication method include:
 - Microsoft Accounts
 
 However, anywhere a site offers Two-Factor Auth via time-based one-time passwords, chances are strong that you can use the Yubikey, and yubikey-totp gui.
+
+For instructions on how to use the Yubikey for TOTP see [[Programming the Yubikey for Time based One Time Passwords.]]
