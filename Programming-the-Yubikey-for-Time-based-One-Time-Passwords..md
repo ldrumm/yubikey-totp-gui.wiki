@@ -4,7 +4,7 @@
 First of all, decide which service you want to use with 2-factor authentication, and check if the hostmasters support [rfc6238](https://tools.ietf.org/html/rfc6238). See also [Wikipedia](https://en.wikipedia.org/wiki/Time-based_One-time_Password_Algorithm) for a good overview of TOTP, including a list of major internet estates supporting this method of 2FA.
 
 - Check your Yubikey Model supports challenge response mode.
-See [This page] and check that your hardware reads "Yes (assisted)" for "OATH – TOTP (TIME)" in the comparison table.
+See [This page](https://www.yubico.com/products/yubikey-hardware/) and check that your hardware reads "Yes (assisted)" for "OATH – TOTP (TIME)" in the comparison table.
 
 - Check you have a free slot
 The standard Yubikey has two slots available.  Slot 1 is factory-preprogrammed to emit Yubikey's special OTPs, but slot 2 is un-populated.  Either can be programmed, but you need to check you're not erasing an important slot.
